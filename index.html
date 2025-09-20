@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gokul R — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0f1724; --card:#0b1220; --muted:#94a3b8; --accent:#7c3aed; --glass: rgba(255,255,255,0.04);
+      --glass-2: rgba(255,255,255,0.02);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;color:#e6eef8;background:linear-gradient(180deg,#071029 0%, #08121b 100%);}
+    .container{max-width:1100px;margin:36px auto;padding:28px}
+    .grid{display:grid;grid-template-columns:320px 1fr;gap:24px}
+    .card{background:linear-gradient(180deg,var(--glass),var(--glass-2));border-radius:14px;padding:20px;box-shadow:0 6px 20px rgba(2,6,23,0.6);backdrop-filter:blur(6px)}
+    .sidebar .avatar{height:120px;width:120px;border-radius:16px;background:linear-gradient(135deg,var(--accent),#5b21b6);display:flex;align-items:center;justify-content:center;font-weight:800;color:white;font-size:22px}
+    h1{margin:0;font-size:28px}
+    h2{margin:0;font-size:18px;color:var(--muted)}
+    .contact{margin-top:14px;display:flex;flex-direction:column;gap:8px;font-size:14px}
+    .pill{display:inline-flex;gap:8px;align-items:center;padding:8px 10px;border-radius:999px;background:rgba(255,255,255,0.03)}
+    .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+    .skill{background:rgba(255,255,255,0.03);padding:8px 10px;border-radius:8px;font-size:13px}
+    .progress{height:8px;background:rgba(255,255,255,0.03);border-radius:999px;overflow:hidden}
+    .bar{height:100%;background:linear-gradient(90deg,var(--accent),#3b82f6)}
+    .main .section{margin-bottom:18px}
+    .row{display:flex;gap:10px;align-items:center}
+    .chips{display:flex;gap:8px;flex-wrap:wrap}
+    .btn{display:inline-block;padding:10px 14px;border-radius:10px;background:var(--accent);color:white;text-decoration:none;font-weight:600}
+    .topbar{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px;border-radius:8px}
+    nav a:hover{color:white}
+    pre{white-space:pre-wrap}
+    footer{margin-top:16px;color:var(--muted);font-size:13px}
+    /* responsive */
+    @media (max-width:880px){.grid{grid-template-columns:1fr}.sidebar{order:2}.main{order:1}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div>
+        <strong style="color:white">Gokul R</strong> — Graphics Designer & Fresher
+      </div>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+
+    <div class="grid">
+      <aside class="card sidebar">
+        <div style="display:flex;gap:12px;align-items:center">
+          <div class="avatar">GR</div>
+          <div>
+            <h1>Gokul R</h1>
+            <h2>Graphics Designer</h2>
+            <div style="margin-top:8px">Tiruchengode • Fresher</div>
+          </div>
+        </div>
+
+        <div class="contact" style="margin-top:18px">
+          <div class="pill">📞 9360990533</div>
+          <div class="pill">✉️ gokulrajkumar168@gmail.com</div>
+          <div class="pill">📍 Tiruchengode, India</div>
+        </div>
+
+        <hr style="margin:16px 0;border:none;border-top:1px solid rgba(255,255,255,0.03)">
+
+        <div>
+          <strong style="color:var(--muted)">Skills</strong>
+          <div class="skills" style="margin-top:8px">
+            <div class="skill">Graphic Design</div>
+            <div class="skill">UI/UX Design</div>
+            <div class="skill">Data Analysis</div>
+            <div class="skill">Java</div>
+            <div class="skill">MS Office</div>
+            <div class="skill">Canva</div>
+            <div class="skill">Video Editing</div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px">
+          <strong style="color:var(--muted)">Languages</strong>
+          <div class="chips" style="margin-top:8px">
+            <div class="pill">English</div>
+            <div class="pill">Tamil</div>
+            <div class="pill">Hindi</div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px">
+          <strong style="color:var(--muted)">Interests</strong>
+          <div class="chips" style="margin-top:8px">
+            <div class="pill">Football</div>
+            <div class="pill">Graphic Design</div>
+          </div>
+        </div>
+
+        <footer>
+          Built personal projects (portfolio, UI/UX designs on Figma).<br>
+          Eager to start a professional journey in non-IT roles.
+        </footer>
+      </aside>
+
+      <main class="main">
+        <section id="about" class="card section">
+          <div class="row" style="justify-content:space-between;align-items:flex-start">
+            <div>
+              <h2 style="margin-bottom:8px">About Me</h2>
+              <p style="color:var(--muted);line-height:1.5">I am Gokul, a Computer Science undergraduate at VET Institute of Arts and Science. As a fresher I bring strong logical thinking, problem-solving, and adaptability — valuable in both IT and non-IT roles such as administration, operations and customer service. Skilled in communication, report preparation, and business tools like MS Office. Enthusiastic to learn industry-specific tools and grow in roles supporting business operations and customer relations.</p>
+            </div>
+            <div style="min-width:200px;text-align:right">
+              <a class="btn" href="#contact">Hire Me</a>
+            </div>
+          </div>
+        </section>
+
+        <section id="skills" class="card section">
+          <h2>Skill Highlights</h2>
+          <div style="margin-top:12px">
+            <div style="margin-bottom:8px">UI/UX Design <div style="height:8px;margin-top:6px" class="progress"><div class="bar" style="width:76%"></div></div></div>
+            <div style="margin-bottom:8px">Graphic Design <div style="height:8px;margin-top:6px" class="progress"><div class="bar" style="width:82%"></div></div></div>
+            <div style="margin-bottom:8px">Data Analysis <div style="height:8px;margin-top:6px" class="progress"><div class="bar" style="width:64%"></div></div></div>
+            <div style="margin-bottom:8px">Java <div style="height:8px;margin-top:6px" class="progress"><div class="bar" style="width:58%"></div></div></div>
+          </div>
+        </section>
+
+        <section id="projects" class="card section">
+          <h2>Projects & Portfolio</h2>
+          <p style="color:var(--muted)">Examples of personal work: portfolio website, UI/UX designs created in Figma, and graphic design pieces made using Canva and other tools. Below are placeholders — replace these with your live project links or images.</p>
+
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px">
+            <article style="padding:12px;background:rgba(255,255,255,0.02);border-radius:10px">
+              <strong>Portfolio Website</strong>
+              <p style="color:var(--muted);font-size:14px;margin-top:8px">A personal portfolio showcasing UI mockups and case studies.</p>
+              <div style="margin-top:8px"><a class="pill" href="#">View</a></div>
+            </article>
+
+            <article style="padding:12px;background:rgba(255,255,255,0.02);border-radius:10px">
+              <strong>Figma UI Case Study</strong>
+              <p style="color:var(--muted);font-size:14px;margin-top:8px">UI/UX wireframes and prototype designs.</p>
+              <div style="margin-top:8px"><a class="pill" href="#">View</a></div>
+            </article>
+
+            <article style="padding:12px;background:rgba(255,255,255,0.02);border-radius:10px">
+              <strong>Graphic Design Pack</strong>
+              <p style="color:var(--muted);font-size:14px;margin-top:8px">Social posts and branding materials made in Canva.</p>
+              <div style="margin-top:8px"><a class="pill" href="#">View</a></div>
+            </article>
+          </div>
+        </section>
+
+        <section id="achievements" class="card section">
+          <h2>Achievements & Certifications</h2>
+          <ul style="color:var(--muted);line-height:1.6">
+            <li>Built personal projects including portfolio and UI/UX designs on Figma.</li>
+            <li>Skilled in communication and report preparation.</li>
+            <li>Certifications: (Add specifics here — e.g., UI/UX certification, Data Analysis courses).</li>
+          </ul>
+        </section>
+
+        <section id="contact" class="card section">
+          <h2>Contact</h2>
+          <p style="color:var(--muted)">Interested in hiring or collaborating? Send a message or email directly.</p>
+          <form onsubmit="handleContact(event)" style="display:flex;flex-direction:column;gap:8px;max-width:520px">
+            <input id="name" placeholder="Your name" required style="padding:10px;border-radius:8px;border:none;background:rgba(255,255,255,0.02);color:white">
+            <input id="email" placeholder="Your email" required style="padding:10px;border-radius:8px;border:none;background:rgba(255,255,255,0.02);color:white">
+            <textarea id="message" placeholder="How can I help?" rows="4" required style="padding:10px;border-radius:8px;border:none;background:rgba(255,255,255,0.02);color:white"></textarea>
+            <div style="display:flex;gap:8px">
+              <button class="btn" type="submit">Send</button>
+              <a class="pill" href="mailto:gokulrajkumar168@gmail.com">Email Me</a>
+            </div>
+          </form>
+        </section>
+
+      </main>
+    </div>
+  </div>
+
+  <script>
+    function handleContact(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const message = document.getElementById('message').value.trim();
+      const subject = encodeURIComponent('Portfolio enquiry from ' + name);
+      const body = encodeURIComponent('Name: '+name+'\\nEmail: '+email+'\\n\\n'+message);
+      const mail = 'mailto:gokulrajkumar168@gmail.com?subject='+subject+'&body='+body;
+      window.location.href = mail;
+    }
+
+    // Smooth scroll for nav
+    document.querySelectorAll('nav a').forEach(a=>{
+      a.addEventListener('click', e=>{
+        e.preventDefault();
+        const id = a.getAttribute('href').slice(1);
+        document.getElementById(id).scrollIntoView({behavior:'smooth'});
+      });
+    });
+  </script>
+</body>
+</html>
